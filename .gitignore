@@ -1,0 +1,57 @@
+# ==========================================
+# Xilinx / AMD Vivado & Vitis .gitignore
+# ==========================================
+
+# Vivado log, journal, and temporary files
+*.jou
+*.log
+*.str
+*.dmp
+*.pb
+*.wdb
+*.backup.jou
+*.backup.log
+*.backup.str
+vivado*.backup.*
+webtalk*
+usage_statistics_webtalk.*
+.Xil/
+
+# Vivado generated project subdirectories
+*.cache/
+*.gen/
+*.hbs/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+*.srcs/sources_1/bd/*/hdl/
+*.srcs/sources_1/bd/*/ip/
+*.srcs/sources_1/bd/*/ipshared/
+*.srcs/sources_1/bd/*/sim/
+*.srcs/sources_1/bd/*/synth/
+*.srcs/sources_1/bd/*/ui/
+
+# Build outputs (uncomment if you want to track bitstreams)
+*.bit
+*.bin
+*.ltx
+*.dcp
+*.xsa
+
+# Vitis / SDK workspace metadata & build outputs
+.metadata/
+.analytics/
+RemoteSystemsTempFiles/
+**/Debug/
+**/Release/
+**/*.elf
+**/*.o
+**/*.d
+
+# OS & Editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/*.log
